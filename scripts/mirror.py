@@ -149,7 +149,7 @@ def _ssl_context(insecure: bool) -> ssl.SSLContext:
     return ssl.create_default_context()
 
 
-def http_get(url: str, dest: Path | None = None) -> tuple[bytes | None, dict, bool]:
+def http_get(url: str, dest: Path | None = None, timeout: int = TIMEOUT) -> tuple[bytes | None, dict, bool]:
     """GET с повтором без проверки TLS (если разрешено). Возвращает (body|None, headers, tls_verified)."""
     allow_insecure = os.environ.get("ALLOW_INSECURE_TLS") == "1"
     attempts = [False, True] if allow_insecure else [False]
@@ -157,7 +157,7 @@ def http_get(url: str, dest: Path | None = None) -> tuple[bytes | None, dict, bo
     for insecure in attempts:
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT,
+            with urllib.request.urlopen(req, timeout=timeout,
                                         context=_ssl_context(insecure)) as resp:
                 headers = {k.lower(): v for k, v in resp.headers.items()}
                 headers["_final_url"] = resp.geturl()
@@ -279,7 +279,15 @@ def write_report(state: dict, repo: str | None) -> None:
 def run(dry_run: bool) -> int:
     repo = os.environ.get("GITHUB_REPOSITORY")
     print(f"Загружаю страницу {PAGE_URL}")
-    body, _, _ = http_get(PAGE_URL)
+    for attempt in range(1, 4):
+        try:
+            body, _, _ = http_get(PAGE_URL, timeout=120)
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  попытка {attempt}: {e}")
+            if attempt == 3:
+                print("❗ Страница НУЦ РК недоступна с этого сервера", file=sys.stderr)
+                return 3
     modules = parse_modules(body.decode("utf-8", "replace"))
     if not modules:
         print("❗ На странице не найдено ни одного модуля — вёрстка изменилась?", file=sys.stderr)

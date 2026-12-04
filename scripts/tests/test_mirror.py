@@ -91,7 +91,7 @@ class DownloadTests(unittest.TestCase):
 </table>"""
         orig_get = mirror.http_get
 
-        def fake_get(url, dest=None):
+        def fake_get(url, dest=None, timeout=None):
             if url == mirror.PAGE_URL:
                 return page.encode(), {}, True
             return orig_get(url, dest)
@@ -121,7 +121,7 @@ class PublishFlowTests(DownloadTests):
         tmp = Path(tempfile.mkdtemp())
         published = []
 
-        def fake_get(url, dest=None):
+        def fake_get(url, dest=None, timeout=None):
             return (page.encode(), {}, True) if url == mirror.PAGE_URL else orig[0](url, dest)
 
         mirror.http_get = fake_get
