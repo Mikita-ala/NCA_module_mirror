@@ -267,10 +267,13 @@ README_HEADER = """# Модули NCALayer
 def write_report(state: dict, repo: str | None) -> None:
     repo = repo or DEFAULT_REPO
     lines = [README_HEADER, "| Модуль | Версия | Скачать |", "|---|---|---|"]
-    rows = [m for m in state["modules"].values() if m.get("tag") and m.get("file")]
+    rows = [m for m in state["modules"].values() if not m.get("removed")]
     for m in sorted(rows, key=lambda m: m["name"].lower()):
-        url = f"https://github.com/{repo}/releases/download/{m['tag']}/{m['file']}"
-        lines.append(f"| {m['name']} | {m['version']} | [{m['file']}]({url}) |")
+        if m.get("tag") and m.get("file"):
+            url = f"https://github.com/{repo}/releases/download/{m['tag']}/{m['file']}"
+            lines.append(f"| {m['name']} | {m['version']} | [{m['file']}]({url}) |")
+        else:
+            lines.append(f"| {m['name']} | {m.get('page_version', '—')} | N/A |")
     if not rows:
         lines.append("| — | — | файлы появятся после первого запуска |")
     REPORT_FILE.write_text("\n".join(lines) + "\n", "utf-8")

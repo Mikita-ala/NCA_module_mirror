@@ -116,7 +116,8 @@ class DownloadTests(unittest.TestCase):
 class PublishFlowTests(DownloadTests):
     def test_publish_then_unchanged(self):
         import tempfile
-        page = f"""<table><tr><td>Хороший</td><td>Версия 2.0</td><td><a href="{self.base}/ok.jar">скачать</a></td></tr></table>"""
+        page = f"""<table><tr><td>Хороший</td><td>Версия 2.0</td><td><a href="{self.base}/ok.jar">скачать</a></td></tr>
+<tr><td>Мёртвый</td><td>Версия 1.0</td><td><a href="{self.base}/gone.jar">скачать</a></td></tr></table>"""
         orig = (mirror.http_get, mirror.release_exists, mirror.publish, mirror.STATE_FILE, mirror.REPORT_FILE)
         tmp = Path(tempfile.mkdtemp())
         published = []
@@ -139,6 +140,7 @@ class PublishFlowTests(DownloadTests):
         self.assertEqual(published, ["horoshiy-v2.0"])
         readme = (tmp / "MODULES.md").read_text("utf-8")
         self.assertIn("| Хороший | 2.0 | [ok.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/horoshiy-v2.0/ok.jar) |", readme)
+        self.assertIn("| Мёртвый | 1.0 | N/A |", readme)
 
 
 if __name__ == "__main__":
