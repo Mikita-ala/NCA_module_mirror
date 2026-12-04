@@ -1,0 +1,56 @@
+name: Mirror NCALayer modules
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # каждый день в 07:17 по Алматы (02:17 UTC)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Только проверить, ничего не публиковать"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # создание релизов и коммит state.json / MODULES.md
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    # Если сайты .gov.kz не открываются с серверов GitHub (геоблок),
+    # поставьте self-hosted runner в Казахстане и замените на: runs-on: self-hosted
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python -m unittest discover -s scripts/tests -v
+
+      - name: Check page and publish new modules
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # у части казахстанских сайтов цепочка сертификатов, которой нет в Ubuntu;
+          # такие файлы скачиваются без проверки TLS и помечаются в описании релиза
+          ALLOW_INSECURE_TLS: "1"
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/mirror.py --dry-run
+          else
+            python scripts/mirror.py
+          fi
+
+      - name: Commit state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md .github/mirror-state.json
+          git diff --cached --quiet || git commit -m "Обновление списка модулей NCALayer"
+          git push
