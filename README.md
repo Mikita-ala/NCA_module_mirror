@@ -33,7 +33,7 @@
 | ИС Doodocs.kz | 1.0 | [doodocs_kz-1.0.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/is-doodocs-kz-v1.0/doodocs_kz-1.0.jar) |
 | ИС «SmartDocs» | 1.4.1 | N/A |
 | ИС «Казначейство-клиент» | 1.1.5 | N/A |
-| Модуль EFIS.KZ | 1.6.2 | N/A |
+| Модуль EFIS.KZ | 1.6.2 | [SkfLayerBundle-1.6.2.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-efis-kz-v1.6.2/SkfLayerBundle-1.6.2.jar) |
 | Модуль Smartcontract | 1.2 | N/A |
 | Модуль Государственные закупки РК | 5.1.2 | [NURSignBundle-5.1.2.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-gosudarstvennye-zakupki-rk-v5.1.2/NURSignBundle-5.1.2.jar) |
 | Модуль ЕЮП | 1.0 | N/A |
