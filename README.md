@@ -13,7 +13,7 @@
 | Devart D-Sign | 1.1.4 | [devart-ncalayer-bundle-1.1.4.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/devart-d-sign-v1.1.4/devart-ncalayer-bundle-1.1.4.jar) |
 | Documentolog | 0.2 | N/A |
 | E-Otinish Signer | 1.0 | [signmodule-signed-1.0.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/e-otinish-signer-v1.0/signmodule-signed-1.0.jar) |
-| eFactoring | 1.2 | N/A |
+| eFactoring | 1.2 | [EfactoringSign-1.0.1.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/efactoring-v1.2/EfactoringSign-1.0.1.jar) |
 | Everflow Signer | 1.16.5 | [EverflowSigner.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/everflow-signer-v1.16.5/EverflowSigner.jar) |
 | eZsigner | 1.2.2 | [NLDocSignerModule-1.2.2-jar-with-dependencies.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/ezsigner-v1.2.2/NLDocSignerModule-1.2.2-jar-with-dependencies.jar) |
 | idocs | 1.0 | [idocs-bundle-1.0.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/idocs-v1.0/idocs-bundle-1.0.jar) |
@@ -36,7 +36,7 @@
 | Модуль EFIS.KZ | 1.6.2 | [SkfLayerBundle-1.6.2.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-efis-kz-v1.6.2/SkfLayerBundle-1.6.2.jar) |
 | Модуль Smartcontract | 1.2 | N/A |
 | Модуль Государственные закупки РК | 5.1.2 | [NURSignBundle-5.1.2.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-gosudarstvennye-zakupki-rk-v5.1.2/NURSignBundle-5.1.2.jar) |
-| Модуль ЕЮП | 1.0 | N/A |
+| Модуль ЕЮП | 1.0 | [eup-nca-signer.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-eyup-v1.0/eup-nca-signer.jar) |
 | Модуль ИС ЭСФ | 1.2 | [esf-signer-1.2.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-is-esf-v1.2/esf-signer-1.2.jar) |
 | Модуль ИСЭЗ (zakup.sk.kz) | 1.0 | N/A |
 | Модуль КНП | 1.2.0 | N/A |
