@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T08:37:54+00:00",
+  "checked_at": "2026-12-18T08:30:29+00:00",
   "modules": {
     "1s-reyting-edo": {
-      "checked_at": "2026-12-17T08:37:30+00:00",
+      "checked_at": "2026-12-18T08:29:57+00:00",
       "error": null,
       "file": "Rating1c_edoBundle_1.9.5.jar",
       "name": "1С-Рейтинг ЭДО",
@@ -15,7 +15,7 @@
       "version": "1.9.5"
     },
     "ak-kamal-tinysign": {
-      "checked_at": "2026-12-17T08:36:32+00:00",
+      "checked_at": "2026-12-18T08:28:56+00:00",
       "error": null,
       "file": "tinysign_ncalayer-2.1.65.jar",
       "name": "Ak Kamal TinySign",
@@ -28,7 +28,7 @@
       "version": "2.1.65"
     },
     "alatau-city-bank": {
-      "checked_at": "2026-12-17T08:37:45+00:00",
+      "checked_at": "2026-12-18T08:30:17+00:00",
       "error": null,
       "file": "kz.acbank.business.api.ncalayer.module-bundle.jar",
       "name": "Alatau City Bank",
@@ -41,7 +41,7 @@
       "version": "1.0.445"
     },
     "amart": {
-      "checked_at": "2026-12-17T08:37:39+00:00",
+      "checked_at": "2026-12-18T08:30:09+00:00",
       "error": "[Errno -2] Name or service not known",
       "name": "Amart",
       "page_version": "1.0",
@@ -49,7 +49,7 @@
       "url": "https://www.amart.kz/ecp/amart-1.0.jar"
     },
     "arta-synergy": {
-      "checked_at": "2026-12-17T08:37:33+00:00",
+      "checked_at": "2026-12-18T08:30:01+00:00",
       "error": null,
       "file": "kz.arta.synergy.signmodule-6.0.jar",
       "name": "Arta Synergy",
@@ -62,7 +62,7 @@
       "version": "6.0"
     },
     "bas-signer": {
-      "checked_at": "2026-12-17T08:37:48+00:00",
+      "checked_at": "2026-12-18T08:30:21+00:00",
       "error": null,
       "file": "multi-signer-1.0.35.jar",
       "name": "BAS Signer",
@@ -75,7 +75,7 @@
       "version": "1.0.35"
     },
     "buhta": {
-      "checked_at": "2026-12-17T08:37:43+00:00",
+      "checked_at": "2026-12-18T08:30:15+00:00",
       "error": null,
       "file": "ncamodule.jar",
       "name": "Бухта",
@@ -88,7 +88,7 @@
       "version": "0.1.3"
     },
     "devart-d-sign": {
-      "checked_at": "2026-12-17T08:37:37+00:00",
+      "checked_at": "2026-12-18T08:30:07+00:00",
       "error": null,
       "file": "devart-ncalayer-bundle-1.1.4.jar",
       "name": "Devart D-Sign",
@@ -101,7 +101,7 @@
       "version": "1.1.4"
     },
     "documentolog": {
-      "checked_at": "2026-12-17T08:37:21+00:00",
+      "checked_at": "2026-12-18T08:29:47+00:00",
       "error": "HTTP 502",
       "name": "Documentolog",
       "page_version": "0.2",
@@ -109,7 +109,7 @@
       "url": "https://documentolog.kz/static/ncalayer/documentolog-0.2.jar"
     },
     "dogovor24": {
-      "checked_at": "2026-12-17T08:37:39+00:00",
+      "checked_at": "2026-12-18T08:30:09+00:00",
       "error": null,
       "file": "kz.dogovor24.module_1.0.5.jar",
       "name": "Договор24",
@@ -122,7 +122,7 @@
       "version": "1.0.5"
     },
     "e-otinish-signer": {
-      "checked_at": "2026-12-17T08:37:50+00:00",
+      "checked_at": "2026-12-18T08:30:23+00:00",
       "error": null,
       "file": "signmodule-signed-1.0.jar",
       "name": "E-Otinish Signer",
@@ -135,7 +135,7 @@
       "version": "1.0"
     },
     "edo-tsnt": {
-      "checked_at": "2026-12-17T08:37:40+00:00",
+      "checked_at": "2026-12-18T08:30:11+00:00",
       "error": null,
       "file": "nca_module-1.0.jar",
       "name": "ЭДО ЦНТ",
@@ -148,7 +148,7 @@
       "version": "1.0"
     },
     "efactoring": {
-      "checked_at": "2026-12-17T08:36:36+00:00",
+      "checked_at": "2026-12-18T08:29:02+00:00",
       "error": "timed out",
       "file": "EfactoringSign-1.0.1.jar",
       "name": "eFactoring",
@@ -161,7 +161,7 @@
       "version": "1.2"
     },
     "everflow-signer": {
-      "checked_at": "2026-12-17T08:36:28+00:00",
+      "checked_at": "2026-12-18T08:28:51+00:00",
       "error": null,
       "file": "EverflowSigner.jar",
       "name": "Everflow Signer",
@@ -174,7 +174,7 @@
       "version": "1.16.5"
     },
     "ezsigner": {
-      "checked_at": "2026-12-17T08:33:01+00:00",
+      "checked_at": "2026-12-18T08:25:17+00:00",
       "error": null,
       "file": "NLDocSignerModule-1.2.2-jar-with-dependencies.jar",
       "name": "eZsigner",
@@ -187,7 +187,7 @@
       "version": "1.2.2"
     },
     "idocs": {
-      "checked_at": "2026-12-17T08:37:51+00:00",
+      "checked_at": "2026-12-18T08:30:25+00:00",
       "error": null,
       "file": "idocs-bundle-1.0.jar",
       "name": "idocs",
@@ -200,7 +200,7 @@
       "version": "1.0"
     },
     "is-doodocs-kz": {
-      "checked_at": "2026-12-17T08:37:31+00:00",
+      "checked_at": "2026-12-18T08:29:59+00:00",
       "error": null,
       "file": "doodocs_kz-1.0.jar",
       "name": "ИС Doodocs.kz",
@@ -213,7 +213,7 @@
       "version": "1.0"
     },
     "is-kaznacheystvo-klient": {
-      "checked_at": "2026-12-17T08:35:22+00:00",
+      "checked_at": "2026-12-18T08:27:08+00:00",
       "error": "timed out",
       "name": "ИС «Казначейство-клиент»",
       "page_version": "1.1.5",
@@ -221,7 +221,7 @@
       "url": "http://client2.kazynashylyk.kz/download/k2SignBundle-1.1.5.jar"
     },
     "is-smartdocs": {
-      "checked_at": "2026-12-17T08:36:26+00:00",
+      "checked_at": "2026-12-18T08:28:48+00:00",
       "error": "[Errno 111] Connection refused",
       "name": "ИС «SmartDocs»",
       "page_version": "1.4.1",
@@ -229,7 +229,7 @@
       "url": "http://91.201.215.24/NCALayerModules/cmssigner-1.4.1.jar"
     },
     "kadagalau-bundle": {
-      "checked_at": "2026-12-17T08:34:37+00:00",
+      "checked_at": "2026-12-18T08:26:23+00:00",
       "error": "timed out",
       "name": "Kadagalau Bundle",
       "page_version": "1.3",
@@ -237,7 +237,7 @@
       "url": "http://10.1.50.25/eias/applets/KadagalauBundle.jar"
     },
     "modul-efis-kz": {
-      "checked_at": "2026-12-17T08:33:03+00:00",
+      "checked_at": "2026-12-18T08:25:20+00:00",
       "error": null,
       "file": "SkfLayerBundle-1.6.2.jar",
       "name": "Модуль EFIS.KZ",
@@ -250,21 +250,21 @@
       "version": "1.6.2"
     },
     "modul-eyup": {
-      "checked_at": "2026-12-17T08:36:20+00:00",
-      "error": null,
+      "checked_at": "2026-12-18T08:28:47+00:00",
+      "error": "HTTP 503",
       "file": "eup-nca-signer.jar",
       "name": "Модуль ЕЮП",
       "page_version": "1.0",
       "published_at": "2026-12-15T21:51:02+00:00",
       "sha256": "c7f1af62640528431e7074196ef8b37543bf2d48fa7b9888348712290555142e",
-      "status": "ok",
+      "status": "error",
       "tag": "modul-eyup-v1.0",
       "url": "http://eup.adilet.gov.kz/api/PluginManager/EupNcaSignerDownload",
       "version": "1.0"
     },
     "modul-gosudarstvennye-zakupki-rk": {
-      "checked_at": "2026-12-17T08:33:06+00:00",
-      "error": "timed out",
+      "checked_at": "2026-12-18T08:25:23+00:00",
+      "error": "[Errno -3] Temporary failure in name resolution",
       "file": "NURSignBundle-5.1.2.jar",
       "name": "Модуль Государственные закупки РК",
       "page_version": "5.1.2",
@@ -276,28 +276,28 @@
       "version": "5.1.2"
     },
     "modul-is-esf": {
-      "checked_at": "2026-12-17T08:36:19+00:00",
-      "error": null,
+      "checked_at": "2026-12-18T08:27:57+00:00",
+      "error": "timed out",
       "file": "esf-signer-1.2.jar",
       "name": "Модуль ИС ЭСФ",
       "page_version": "1.2",
       "published_at": "2026-12-04T13:21:41+00:00",
       "sha256": "d617ab3cd0317c493bba15211d5e144b61d1a35bdda7a39ed5c1ac1075cb30d9",
-      "status": "ok",
+      "status": "error",
       "tag": "modul-is-esf-v1.2",
       "url": "https://kgd.gov.kz/sites/default/files/ftpdata/ESF/NClayer/esf-signer-1.2.jar",
       "version": "1.2"
     },
     "modul-isez-zakup-sk-kz": {
-      "checked_at": "2026-12-17T08:36:09+00:00",
-      "error": "[Errno -3] Temporary failure in name resolution",
+      "checked_at": "2026-12-18T08:27:56+00:00",
+      "error": "HTTP 403",
       "name": "Модуль ИСЭЗ (zakup.sk.kz)",
       "page_version": "1.0",
       "status": "error",
       "url": "https://pki.gov.kz/docs/nl_ru/bundles/Downloading%20https:/zakup.sk.kz/content/download/eproc-module-1.0.jar"
     },
     "modul-knp": {
-      "checked_at": "2026-12-17T08:33:52+00:00",
+      "checked_at": "2026-12-18T08:25:34+00:00",
       "error": "timed out",
       "name": "Модуль КНП",
       "page_version": "1.2.0",
@@ -305,7 +305,7 @@
       "url": "http://cabinet.kgd.gov.kz/knp/ncalayer/sono_knp_ncalayer_module-1.2.0.jar"
     },
     "modul-sfd-qiwi": {
-      "checked_at": "2026-12-17T08:36:07+00:00",
+      "checked_at": "2026-12-18T08:27:54+00:00",
       "error": null,
       "file": "SecurityUtils-1.3.jar",
       "name": "Модуль СФД (QIWI)",
@@ -318,7 +318,7 @@
       "version": "1.3"
     },
     "modul-smartcontract": {
-      "checked_at": "2026-12-17T08:36:29+00:00",
+      "checked_at": "2026-12-18T08:28:53+00:00",
       "error": "HTTP 403",
       "name": "Модуль Smartcontract",
       "page_version": "1.2",
@@ -326,7 +326,7 @@
       "url": "https://smartcontract.kz/nca/module/smartcontractModule.jar"
     },
     "motiware": {
-      "checked_at": "2026-12-17T08:37:42+00:00",
+      "checked_at": "2026-12-18T08:30:13+00:00",
       "error": null,
       "file": "motiware-ncalayer-1.0.jar",
       "name": "Motiware",
@@ -339,7 +339,7 @@
       "version": "1.0"
     },
     "omarket": {
-      "checked_at": "2026-12-17T08:36:31+00:00",
+      "checked_at": "2026-12-18T08:28:54+00:00",
       "error": "HTTP 404",
       "name": "ОМАРКЕТ",
       "page_version": "1.0.7",
@@ -347,7 +347,7 @@
       "url": "https://omarket.kz/upload/market-signer-1.0.7.jar"
     },
     "onaidocs-sign-bundle": {
-      "checked_at": "2026-12-17T08:37:52+00:00",
+      "checked_at": "2026-12-18T08:30:27+00:00",
       "error": null,
       "file": "onaidocs-sign-bundle-1.1.0.jar",
       "name": "OnaiDocs Sign Bundle",
@@ -360,7 +360,7 @@
       "version": "1.1.0"
     },
     "ploschadka-zakupok-ztender-kz": {
-      "checked_at": "2026-12-17T08:36:32+00:00",
+      "checked_at": "2026-12-18T08:28:56+00:00",
       "error": "[Errno -2] Name or service not known",
       "name": "Площадка закупок ztender.kz",
       "page_version": "1.0",
@@ -368,7 +368,7 @@
       "url": "https://ztender.kz/download/ztender-module-1.0.jar"
     },
     "qoltanba": {
-      "checked_at": "2026-12-17T08:36:34+00:00",
+      "checked_at": "2026-12-18T08:28:59+00:00",
       "error": null,
       "file": "qoltanba-1.1.jar",
       "name": "Qoltanba",
@@ -381,7 +381,7 @@
       "version": "1.1"
     },
     "sed-metadoc": {
-      "checked_at": "2026-12-17T08:37:36+00:00",
+      "checked_at": "2026-12-18T08:30:05+00:00",
       "error": null,
       "file": "metadoc-1.7.jar",
       "name": "СЭД MetaDoc",
@@ -394,7 +394,7 @@
       "version": "1.7"
     },
     "sign-energy": {
-      "checked_at": "2026-12-17T08:37:43+00:00",
+      "checked_at": "2026-12-18T08:30:15+00:00",
       "error": null,
       "file": "SignEnergy-2.0.0.jar",
       "name": "Sign Energy",
@@ -407,7 +407,7 @@
       "version": "2.0.0"
     },
     "simbase": {
-      "checked_at": "2026-12-17T08:36:35+00:00",
+      "checked_at": "2026-12-18T08:29:00+00:00",
       "error": null,
       "file": "SimbaseNcaLayerBundle-2.4.jar",
       "name": "SimBase",
@@ -420,7 +420,7 @@
       "version": "2.4"
     },
     "tradecab": {
-      "checked_at": "2026-12-17T08:37:28+00:00",
+      "checked_at": "2026-12-18T08:29:55+00:00",
       "error": null,
       "file": "fhs-signer-2.0.0.jar",
       "name": "TradeCab",
@@ -433,7 +433,7 @@
       "version": "2.0.0"
     },
     "uchet-kz": {
-      "checked_at": "2026-12-17T08:36:26+00:00",
+      "checked_at": "2026-12-18T08:28:49+00:00",
       "error": null,
       "file": "kz.uchet.signUtil-1.5.jar",
       "name": "Uchet.kz",
@@ -446,7 +446,7 @@
       "version": "1.5"
     },
     "uchet-kz-esf": {
-      "checked_at": "2026-12-17T08:37:47+00:00",
+      "checked_at": "2026-12-18T08:30:20+00:00",
       "error": null,
       "file": "UchetEsfSignBundle-1.0.jar",
       "name": "Uchet.kz ESF",
@@ -459,7 +459,7 @@
       "version": "1.0"
     },
     "workspace-signer": {
-      "checked_at": "2026-12-17T08:37:34+00:00",
+      "checked_at": "2026-12-18T08:30:03+00:00",
       "error": null,
       "file": "WorkspaceSigner-1.3.jar",
       "name": "Workspace Signer",
@@ -472,7 +472,7 @@
       "version": "1.3"
     },
     "xdox-kz": {
-      "checked_at": "2026-12-17T08:37:32+00:00",
+      "checked_at": "2026-12-18T08:30:00+00:00",
       "error": "HTTP 404",
       "name": "Xdox.kz",
       "page_version": "1.1",
