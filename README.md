@@ -39,7 +39,7 @@
 | Модуль ЕЮП | 1.0 | [eup-nca-signer.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-eyup-v1.0/eup-nca-signer.jar) |
 | Модуль ИС ЭСФ | 1.2 | [esf-signer-1.2.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-is-esf-v1.2/esf-signer-1.2.jar) |
 | Модуль ИСЭЗ (zakup.sk.kz) | 1.0 | N/A |
-| Модуль КНП | 1.2.0 | N/A |
+| Модуль КНП | 1.2.0 | [sono_knp_ncalayer_module-1.2.0.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-knp-v1.2.0/sono_knp_ncalayer_module-1.2.0.jar) |
 | Модуль СФД (QIWI) | 1.3 | [SecurityUtils-1.3.jar](https://github.com/Mikita-ala/NCA_module_mirror/releases/download/modul-sfd-qiwi-v1.3/SecurityUtils-1.3.jar) |
 | ОМАРКЕТ | 1.0.7 | N/A |
 | Площадка закупок ztender.kz | 1.0 | N/A |
